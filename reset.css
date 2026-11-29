@@ -1,0 +1,81 @@
+/* ==== Modern CSS Reset ==== */
+
+/* 1. Use a more intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 3. Improve text rendering */
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 4. Set sensible defaults for body */
+body {
+    line-height: 1.5;
+    font-family: system-ui, sans-serif;
+    background-color: #fff;
+    color: #000;
+}
+
+/* 5. Remove list styles */
+ul,
+ol {
+    list-style: none;
+}
+
+/* 6. Remove default link styles */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* 7. Make images and media responsive */
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+/* 8. Remove form element styles */
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 9. Ensure tables have no spacing */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* 10. Prevent text overflow */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 11. Set default height for html/body */
+html,
+body {
+    height: 100%;
+}
