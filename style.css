@@ -84,10 +84,10 @@ section {
 
 .card {
     max-width: 1080px;
-
+    color: inherit;
 }
 
-img {
+main img {
     width: 100%;
 }
 
@@ -124,8 +124,10 @@ img {
     transition: 0.3s;
 }
 
-.card-btns button {
+.card-btns span {
     padding: 12px;
+    background: white;
+    color: black;
 }
 
 .card-img:hover>.card-btns {
